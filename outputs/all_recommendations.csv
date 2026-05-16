@@ -1,0 +1,501 @@
+intern_id,role_type,rank,course_id,title,category,level,duration_hrs,predicted_rating
+I001,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,3.828
+I001,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,3.682
+I001,analyst,3,C005,SQL for Data Science,Database,Beginner,8,3.545
+I001,analyst,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.445
+I001,analyst,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.408
+I002,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.257
+I002,generalist,2,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,4.062
+I002,generalist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,4.034
+I002,generalist,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.966
+I002,generalist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.909
+I003,data_engineer,1,C014,Data Engineering Basics,Engineering,Intermediate,12,4.07
+I003,data_engineer,2,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.818
+I003,data_engineer,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.8
+I003,data_engineer,4,C001,Python Fundamentals,Programming,Beginner,10,3.667
+I003,data_engineer,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.646
+I004,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.013
+I004,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.738
+I004,generalist,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.644
+I004,generalist,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.614
+I004,generalist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.591
+I005,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,3.948
+I005,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.796
+I005,generalist,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.663
+I005,generalist,4,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.573
+I005,generalist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.535
+I006,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,3.915
+I006,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,3.779
+I006,ml_engineer,3,C005,SQL for Data Science,Database,Beginner,8,3.67
+I006,ml_engineer,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.556
+I006,ml_engineer,5,C014,Data Engineering Basics,Engineering,Intermediate,12,3.534
+I007,data_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.261
+I007,data_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,4.116
+I007,data_engineer,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,4.073
+I007,data_engineer,4,C005,SQL for Data Science,Database,Beginner,8,3.99
+I007,data_engineer,5,C014,Data Engineering Basics,Engineering,Intermediate,12,3.981
+I008,data_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,3.979
+I008,data_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,3.937
+I008,data_engineer,3,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.657
+I008,data_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.628
+I008,data_engineer,5,C005,SQL for Data Science,Database,Beginner,8,3.611
+I009,data_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.056
+I009,data_engineer,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.94
+I009,data_engineer,3,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.672
+I009,data_engineer,4,C001,Python Fundamentals,Programming,Beginner,10,3.671
+I009,data_engineer,5,C005,SQL for Data Science,Database,Beginner,8,3.656
+I010,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.186
+I010,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,4.064
+I010,generalist,3,C015,Business & Communication,Soft Skills,Beginner,6,4.019
+I010,generalist,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.907
+I010,generalist,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.895
+I011,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.044
+I011,analyst,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.756
+I011,analyst,3,C008,NLP Fundamentals,ML/AI,Advanced,25,3.614
+I011,analyst,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.584
+I011,analyst,5,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.578
+I012,data_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,3.973
+I012,data_engineer,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.747
+I012,data_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.7
+I012,data_engineer,4,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.459
+I012,data_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.422
+I013,generalist,1,C015,Business & Communication,Soft Skills,Beginner,6,3.928
+I013,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.882
+I013,generalist,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.859
+I013,generalist,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.795
+I013,generalist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.762
+I014,ml_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,4.254
+I014,ml_engineer,2,C006,Data Visualization,Data Science,Intermediate,10,4.237
+I014,ml_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.921
+I014,ml_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.846
+I014,ml_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.776
+I015,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.097
+I015,analyst,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.929
+I015,analyst,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.847
+I015,analyst,4,C001,Python Fundamentals,Programming,Beginner,10,3.716
+I015,analyst,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.712
+I016,ml_engineer,1,C001,Python Fundamentals,Programming,Beginner,10,3.617
+I016,ml_engineer,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.617
+I016,ml_engineer,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.617
+I016,ml_engineer,4,C006,Data Visualization,Data Science,Intermediate,10,3.617
+I016,ml_engineer,5,C007,Statistics for ML,Mathematics,Intermediate,15,3.617
+I017,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.128
+I017,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,3.887
+I017,analyst,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.857
+I017,analyst,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.803
+I017,analyst,5,C005,SQL for Data Science,Database,Beginner,8,3.738
+I018,generalist,1,C003,Machine Learning Basics,ML/AI,Intermediate,20,2.978
+I018,generalist,2,C005,SQL for Data Science,Database,Beginner,8,2.847
+I018,generalist,3,C008,NLP Fundamentals,ML/AI,Advanced,25,2.798
+I018,generalist,4,C011,Feature Engineering,Data Science,Advanced,18,2.726
+I018,generalist,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,2.712
+I019,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,3.936
+I019,data_scientist,2,C005,SQL for Data Science,Database,Beginner,8,3.887
+I019,data_scientist,3,C010,Git & Version Control,Engineering,Beginner,5,3.536
+I019,data_scientist,4,C011,Feature Engineering,Data Science,Advanced,18,3.468
+I019,data_scientist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.454
+I020,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.371
+I020,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,4.353
+I020,analyst,3,C005,SQL for Data Science,Database,Beginner,8,4.287
+I020,analyst,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,4.264
+I020,analyst,5,C014,Data Engineering Basics,Engineering,Intermediate,12,4.208
+I021,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,3.77
+I021,ml_engineer,2,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.399
+I021,ml_engineer,3,C008,NLP Fundamentals,ML/AI,Advanced,25,3.364
+I021,ml_engineer,4,C011,Feature Engineering,Data Science,Advanced,18,3.301
+I021,ml_engineer,5,C001,Python Fundamentals,Programming,Beginner,10,3.292
+I022,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.432
+I022,generalist,2,C015,Business & Communication,Soft Skills,Beginner,6,4.429
+I022,generalist,3,C005,SQL for Data Science,Database,Beginner,8,4.125
+I022,generalist,4,C014,Data Engineering Basics,Engineering,Intermediate,12,4.108
+I022,generalist,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.989
+I023,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.095
+I023,analyst,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.935
+I023,analyst,3,C010,Git & Version Control,Engineering,Beginner,5,3.713
+I023,analyst,4,C011,Feature Engineering,Data Science,Advanced,18,3.708
+I023,analyst,5,C007,Statistics for ML,Mathematics,Intermediate,15,3.616
+I024,data_scientist,1,C015,Business & Communication,Soft Skills,Beginner,6,4.031
+I024,data_scientist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.974
+I024,data_scientist,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.864
+I024,data_scientist,4,C005,SQL for Data Science,Database,Beginner,8,3.823
+I024,data_scientist,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.747
+I025,data_scientist,1,C001,Python Fundamentals,Programming,Beginner,10,3.805
+I025,data_scientist,2,C006,Data Visualization,Data Science,Intermediate,10,3.765
+I025,data_scientist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.666
+I025,data_scientist,4,C015,Business & Communication,Soft Skills,Beginner,6,3.664
+I025,data_scientist,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.452
+I026,data_engineer,1,C014,Data Engineering Basics,Engineering,Intermediate,12,3.457
+I026,data_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,3.445
+I026,data_engineer,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.297
+I026,data_engineer,4,C013,Time Series Analysis,Data Science,Advanced,20,3.225
+I026,data_engineer,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.182
+I027,data_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,3.857
+I027,data_engineer,2,C006,Data Visualization,Data Science,Intermediate,10,3.849
+I027,data_engineer,3,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.629
+I027,data_engineer,4,C005,SQL for Data Science,Database,Beginner,8,3.61
+I027,data_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.59
+I028,ml_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,4.307
+I028,ml_engineer,2,C014,Data Engineering Basics,Engineering,Intermediate,12,4.254
+I028,ml_engineer,3,C005,SQL for Data Science,Database,Beginner,8,4.124
+I028,ml_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,4.11
+I028,ml_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,4.027
+I029,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.375
+I029,analyst,2,C005,SQL for Data Science,Database,Beginner,8,4.038
+I029,analyst,3,C014,Data Engineering Basics,Engineering,Intermediate,12,4.036
+I029,analyst,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,4.007
+I029,analyst,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.975
+I030,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.146
+I030,analyst,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.898
+I030,analyst,3,C005,SQL for Data Science,Database,Beginner,8,3.89
+I030,analyst,4,C008,NLP Fundamentals,ML/AI,Advanced,25,3.665
+I030,analyst,5,C011,Feature Engineering,Data Science,Advanced,18,3.639
+I031,data_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,3.825
+I031,data_engineer,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.699
+I031,data_engineer,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.603
+I031,data_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.587
+I031,data_engineer,5,C007,Statistics for ML,Mathematics,Intermediate,15,3.285
+I032,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.051
+I032,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,3.989
+I032,analyst,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.871
+I032,analyst,4,C005,SQL for Data Science,Database,Beginner,8,3.858
+I032,analyst,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.803
+I033,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,4.176
+I033,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,4.143
+I033,analyst,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.91
+I033,analyst,4,C008,NLP Fundamentals,ML/AI,Advanced,25,3.832
+I033,analyst,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.826
+I034,data_scientist,1,C015,Business & Communication,Soft Skills,Beginner,6,4.111
+I034,data_scientist,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.841
+I034,data_scientist,3,C008,NLP Fundamentals,ML/AI,Advanced,25,3.735
+I034,data_scientist,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.724
+I034,data_scientist,5,C013,Time Series Analysis,Data Science,Advanced,20,3.711
+I035,data_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.012
+I035,data_engineer,2,C005,SQL for Data Science,Database,Beginner,8,3.766
+I035,data_engineer,3,C013,Time Series Analysis,Data Science,Advanced,20,3.636
+I035,data_engineer,4,C010,Git & Version Control,Engineering,Beginner,5,3.601
+I035,data_engineer,5,C001,Python Fundamentals,Programming,Beginner,10,3.462
+I036,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,3.717
+I036,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.509
+I036,generalist,3,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.421
+I036,generalist,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.411
+I036,generalist,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.404
+I037,data_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.305
+I037,data_engineer,2,C014,Data Engineering Basics,Engineering,Intermediate,12,4.118
+I037,data_engineer,3,C015,Business & Communication,Soft Skills,Beginner,6,4.054
+I037,data_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,4.011
+I037,data_engineer,5,C005,SQL for Data Science,Database,Beginner,8,3.959
+I038,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.116
+I038,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.93
+I038,generalist,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.917
+I038,generalist,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.883
+I038,generalist,5,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.73
+I039,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,3.385
+I039,data_scientist,2,C015,Business & Communication,Soft Skills,Beginner,6,3.295
+I039,data_scientist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.22
+I039,data_scientist,4,C005,SQL for Data Science,Database,Beginner,8,3.172
+I039,data_scientist,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.086
+I040,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.011
+I040,ml_engineer,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.806
+I040,ml_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.765
+I040,ml_engineer,4,C005,SQL for Data Science,Database,Beginner,8,3.719
+I040,ml_engineer,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.688
+I041,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,3.734
+I041,analyst,2,C006,Data Visualization,Data Science,Intermediate,10,3.672
+I041,analyst,3,C005,SQL for Data Science,Database,Beginner,8,3.636
+I041,analyst,4,C014,Data Engineering Basics,Engineering,Intermediate,12,3.453
+I041,analyst,5,C010,Git & Version Control,Engineering,Beginner,5,3.255
+I042,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,3.56
+I042,data_scientist,2,C015,Business & Communication,Soft Skills,Beginner,6,3.468
+I042,data_scientist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.392
+I042,data_scientist,4,C005,SQL for Data Science,Database,Beginner,8,3.35
+I042,data_scientist,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.112
+I043,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,3.731
+I043,analyst,2,C006,Data Visualization,Data Science,Intermediate,10,3.717
+I043,analyst,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.505
+I043,analyst,4,C014,Data Engineering Basics,Engineering,Intermediate,12,3.484
+I043,analyst,5,C001,Python Fundamentals,Programming,Beginner,10,3.382
+I044,ml_engineer,1,C014,Data Engineering Basics,Engineering,Intermediate,12,3.798
+I044,ml_engineer,2,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.59
+I044,ml_engineer,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.544
+I044,ml_engineer,4,C005,SQL for Data Science,Database,Beginner,8,3.484
+I044,ml_engineer,5,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.433
+I045,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.188
+I045,ml_engineer,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.906
+I045,ml_engineer,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.905
+I045,ml_engineer,4,C001,Python Fundamentals,Programming,Beginner,10,3.872
+I045,ml_engineer,5,C005,SQL for Data Science,Database,Beginner,8,3.803
+I046,data_scientist,1,C014,Data Engineering Basics,Engineering,Intermediate,12,4.005
+I046,data_scientist,2,C010,Git & Version Control,Engineering,Beginner,5,3.778
+I046,data_scientist,3,C005,SQL for Data Science,Database,Beginner,8,3.742
+I046,data_scientist,4,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.717
+I046,data_scientist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.595
+I047,ml_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,4.099
+I047,ml_engineer,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.981
+I047,ml_engineer,3,C008,NLP Fundamentals,ML/AI,Advanced,25,3.835
+I047,ml_engineer,4,C011,Feature Engineering,Data Science,Advanced,18,3.73
+I047,ml_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.707
+I048,generalist,1,C015,Business & Communication,Soft Skills,Beginner,6,3.993
+I048,generalist,2,C006,Data Visualization,Data Science,Intermediate,10,3.878
+I048,generalist,3,C005,SQL for Data Science,Database,Beginner,8,3.626
+I048,generalist,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.612
+I048,generalist,5,C001,Python Fundamentals,Programming,Beginner,10,3.463
+I049,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,3.608
+I049,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,3.345
+I049,ml_engineer,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.297
+I049,ml_engineer,4,C001,Python Fundamentals,Programming,Beginner,10,3.294
+I049,ml_engineer,5,C010,Git & Version Control,Engineering,Beginner,5,3.256
+I050,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,3.676
+I050,analyst,2,C005,SQL for Data Science,Database,Beginner,8,3.547
+I050,analyst,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.464
+I050,analyst,4,C011,Feature Engineering,Data Science,Advanced,18,3.251
+I050,analyst,5,C001,Python Fundamentals,Programming,Beginner,10,3.145
+I051,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,3.577
+I051,analyst,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.415
+I051,analyst,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.363
+I051,analyst,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.359
+I051,analyst,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.314
+I052,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,3.773
+I052,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,3.647
+I052,analyst,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.511
+I052,analyst,4,C005,SQL for Data Science,Database,Beginner,8,3.48
+I052,analyst,5,C010,Git & Version Control,Engineering,Beginner,5,3.375
+I053,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,4.175
+I053,analyst,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.977
+I053,analyst,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.924
+I053,analyst,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.804
+I053,analyst,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.764
+I054,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.236
+I054,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.979
+I054,generalist,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.921
+I054,generalist,4,C008,NLP Fundamentals,ML/AI,Advanced,25,3.785
+I054,generalist,5,C001,Python Fundamentals,Programming,Beginner,10,3.731
+I055,data_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.135
+I055,data_engineer,2,C014,Data Engineering Basics,Engineering,Intermediate,12,4.023
+I055,data_engineer,3,C005,SQL for Data Science,Database,Beginner,8,3.957
+I055,data_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.911
+I055,data_engineer,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.732
+I056,data_scientist,1,C015,Business & Communication,Soft Skills,Beginner,6,3.735
+I056,data_scientist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.556
+I056,data_scientist,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.526
+I056,data_scientist,4,C008,NLP Fundamentals,ML/AI,Advanced,25,3.414
+I056,data_scientist,5,C005,SQL for Data Science,Database,Beginner,8,3.412
+I057,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,3.994
+I057,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,3.93
+I057,analyst,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.885
+I057,analyst,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.755
+I057,analyst,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.734
+I058,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.134
+I058,ml_engineer,2,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,4.014
+I058,ml_engineer,3,C015,Business & Communication,Soft Skills,Beginner,6,3.939
+I058,ml_engineer,4,C014,Data Engineering Basics,Engineering,Intermediate,12,3.894
+I058,ml_engineer,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.778
+I059,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,3.923
+I059,analyst,2,C005,SQL for Data Science,Database,Beginner,8,3.867
+I059,analyst,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.739
+I059,analyst,4,C014,Data Engineering Basics,Engineering,Intermediate,12,3.704
+I059,analyst,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.598
+I060,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.476
+I060,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,4.426
+I060,ml_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,4.282
+I060,ml_engineer,4,C005,SQL for Data Science,Database,Beginner,8,4.268
+I060,ml_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,4.117
+I061,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,3.609
+I061,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,3.48
+I061,ml_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.378
+I061,ml_engineer,4,C005,SQL for Data Science,Database,Beginner,8,3.366
+I061,ml_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.191
+I062,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,3.867
+I062,analyst,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.663
+I062,analyst,3,C005,SQL for Data Science,Database,Beginner,8,3.527
+I062,analyst,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.495
+I062,analyst,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.449
+I063,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.062
+I063,generalist,2,C015,Business & Communication,Soft Skills,Beginner,6,3.897
+I063,generalist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.814
+I063,generalist,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.729
+I063,generalist,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.699
+I064,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.324
+I064,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,4.25
+I064,ml_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,4.124
+I064,ml_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,4.048
+I064,ml_engineer,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.932
+I065,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.473
+I065,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,4.262
+I065,ml_engineer,3,C005,SQL for Data Science,Database,Beginner,8,4.212
+I065,ml_engineer,4,C014,Data Engineering Basics,Engineering,Intermediate,12,4.206
+I065,ml_engineer,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,4.114
+I066,analyst,1,C014,Data Engineering Basics,Engineering,Intermediate,12,3.63
+I066,analyst,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.597
+I066,analyst,3,C013,Time Series Analysis,Data Science,Advanced,20,3.347
+I066,analyst,4,C007,Statistics for ML,Mathematics,Intermediate,15,3.315
+I066,analyst,5,C011,Feature Engineering,Data Science,Advanced,18,3.305
+I067,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,3.805
+I067,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,3.599
+I067,ml_engineer,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.442
+I067,ml_engineer,4,C010,Git & Version Control,Engineering,Beginner,5,3.411
+I067,ml_engineer,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.324
+I068,ml_engineer,1,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.322
+I068,ml_engineer,2,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.305
+I068,ml_engineer,3,C010,Git & Version Control,Engineering,Beginner,5,3.292
+I068,ml_engineer,4,C001,Python Fundamentals,Programming,Beginner,10,3.29
+I068,ml_engineer,5,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.16
+I069,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,3.98
+I069,analyst,2,C005,SQL for Data Science,Database,Beginner,8,3.897
+I069,analyst,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.816
+I069,analyst,4,C010,Git & Version Control,Engineering,Beginner,5,3.687
+I069,analyst,5,C011,Feature Engineering,Data Science,Advanced,18,3.571
+I070,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,3.946
+I070,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,3.91
+I070,analyst,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.674
+I070,analyst,4,C013,Time Series Analysis,Data Science,Advanced,20,3.549
+I070,analyst,5,C011,Feature Engineering,Data Science,Advanced,18,3.488
+I071,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,3.442
+I071,data_scientist,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.253
+I071,data_scientist,3,C005,SQL for Data Science,Database,Beginner,8,3.159
+I071,data_scientist,4,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.153
+I071,data_scientist,5,C001,Python Fundamentals,Programming,Beginner,10,3.104
+I072,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.235
+I072,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,4.046
+I072,generalist,3,C001,Python Fundamentals,Programming,Beginner,10,3.987
+I072,generalist,4,C008,NLP Fundamentals,ML/AI,Advanced,25,3.867
+I072,generalist,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.832
+I073,generalist,1,C015,Business & Communication,Soft Skills,Beginner,6,4.739
+I073,generalist,2,C006,Data Visualization,Data Science,Intermediate,10,4.721
+I073,generalist,3,C008,NLP Fundamentals,ML/AI,Advanced,25,4.424
+I073,generalist,4,C005,SQL for Data Science,Database,Beginner,8,4.412
+I073,generalist,5,C001,Python Fundamentals,Programming,Beginner,10,4.388
+I074,ml_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,3.835
+I074,ml_engineer,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.707
+I074,ml_engineer,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.639
+I074,ml_engineer,4,C001,Python Fundamentals,Programming,Beginner,10,3.552
+I074,ml_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.531
+I075,generalist,1,C015,Business & Communication,Soft Skills,Beginner,6,3.701
+I075,generalist,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.455
+I075,generalist,3,C001,Python Fundamentals,Programming,Beginner,10,3.385
+I075,generalist,4,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.272
+I075,generalist,5,C013,Time Series Analysis,Data Science,Advanced,20,3.147
+I076,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.112
+I076,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,4.036
+I076,ml_engineer,3,C008,NLP Fundamentals,ML/AI,Advanced,25,3.779
+I076,ml_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.751
+I076,ml_engineer,5,C010,Git & Version Control,Engineering,Beginner,5,3.56
+I077,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,4.159
+I077,data_scientist,2,C015,Business & Communication,Soft Skills,Beginner,6,4.096
+I077,data_scientist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.959
+I077,data_scientist,4,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.79
+I077,data_scientist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.756
+I078,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,3.79
+I078,analyst,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.659
+I078,analyst,3,C010,Git & Version Control,Engineering,Beginner,5,3.512
+I078,analyst,4,C007,Statistics for ML,Mathematics,Intermediate,15,3.347
+I078,analyst,5,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.346
+I079,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,3.568
+I079,analyst,2,C015,Business & Communication,Soft Skills,Beginner,6,3.544
+I079,analyst,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.287
+I079,analyst,4,C008,NLP Fundamentals,ML/AI,Advanced,25,3.28
+I079,analyst,5,C001,Python Fundamentals,Programming,Beginner,10,3.28
+I080,analyst,1,C006,Data Visualization,Data Science,Intermediate,10,3.868
+I080,analyst,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.559
+I080,analyst,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.555
+I080,analyst,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.454
+I080,analyst,5,C001,Python Fundamentals,Programming,Beginner,10,3.421
+I081,generalist,1,C015,Business & Communication,Soft Skills,Beginner,6,4.036
+I081,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,4.005
+I081,generalist,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.9
+I081,generalist,4,C005,SQL for Data Science,Database,Beginner,8,3.858
+I081,generalist,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.819
+I082,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,3.815
+I082,data_scientist,2,C015,Business & Communication,Soft Skills,Beginner,6,3.655
+I082,data_scientist,3,C005,SQL for Data Science,Database,Beginner,8,3.548
+I082,data_scientist,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.46
+I082,data_scientist,5,C010,Git & Version Control,Engineering,Beginner,5,3.347
+I083,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.022
+I083,generalist,2,C005,SQL for Data Science,Database,Beginner,8,3.906
+I083,generalist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.874
+I083,generalist,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.83
+I083,generalist,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.702
+I084,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.028
+I084,generalist,2,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.852
+I084,generalist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.835
+I084,generalist,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.775
+I084,generalist,5,C005,SQL for Data Science,Database,Beginner,8,3.751
+I085,data_scientist,1,C014,Data Engineering Basics,Engineering,Intermediate,12,4.042
+I085,data_scientist,2,C005,SQL for Data Science,Database,Beginner,8,3.948
+I085,data_scientist,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.915
+I085,data_scientist,4,C001,Python Fundamentals,Programming,Beginner,10,3.821
+I085,data_scientist,5,C010,Git & Version Control,Engineering,Beginner,5,3.81
+I086,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,4.3
+I086,data_scientist,2,C015,Business & Communication,Soft Skills,Beginner,6,4.07
+I086,data_scientist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.981
+I086,data_scientist,4,C008,NLP Fundamentals,ML/AI,Advanced,25,3.889
+I086,data_scientist,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.888
+I087,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,3.572
+I087,data_scientist,2,C015,Business & Communication,Soft Skills,Beginner,6,3.439
+I087,data_scientist,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.411
+I087,data_scientist,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.2
+I087,data_scientist,5,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.197
+I088,data_scientist,1,C015,Business & Communication,Soft Skills,Beginner,6,3.769
+I088,data_scientist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.563
+I088,data_scientist,3,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.427
+I088,data_scientist,4,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.375
+I088,data_scientist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.365
+I089,analyst,1,C015,Business & Communication,Soft Skills,Beginner,6,4.069
+I089,analyst,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.745
+I089,analyst,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.742
+I089,analyst,4,C010,Git & Version Control,Engineering,Beginner,5,3.595
+I089,analyst,5,C008,NLP Fundamentals,ML/AI,Advanced,25,3.542
+I090,data_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,3.908
+I090,data_engineer,2,C014,Data Engineering Basics,Engineering,Intermediate,12,3.818
+I090,data_engineer,3,C005,SQL for Data Science,Database,Beginner,8,3.708
+I090,data_engineer,4,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.578
+I090,data_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.548
+I091,data_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,4.133
+I091,data_engineer,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.878
+I091,data_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.838
+I091,data_engineer,4,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.837
+I091,data_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.782
+I092,data_scientist,1,C005,SQL for Data Science,Database,Beginner,8,3.766
+I092,data_scientist,2,C001,Python Fundamentals,Programming,Beginner,10,3.693
+I092,data_scientist,3,C010,Git & Version Control,Engineering,Beginner,5,3.618
+I092,data_scientist,4,C007,Statistics for ML,Mathematics,Intermediate,15,3.543
+I092,data_scientist,5,C011,Feature Engineering,Data Science,Advanced,18,3.541
+I093,data_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.244
+I093,data_engineer,2,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.765
+I093,data_engineer,3,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.676
+I093,data_engineer,4,C013,Time Series Analysis,Data Science,Advanced,20,3.654
+I093,data_engineer,5,C011,Feature Engineering,Data Science,Advanced,18,3.635
+I094,data_engineer,1,C001,Python Fundamentals,Programming,Beginner,10,3.617
+I094,data_engineer,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.617
+I094,data_engineer,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.617
+I094,data_engineer,4,C005,SQL for Data Science,Database,Beginner,8,3.617
+I094,data_engineer,5,C006,Data Visualization,Data Science,Intermediate,10,3.617
+I095,data_scientist,1,C006,Data Visualization,Data Science,Intermediate,10,4.091
+I095,data_scientist,2,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.883
+I095,data_scientist,3,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.87
+I095,data_scientist,4,C008,NLP Fundamentals,ML/AI,Advanced,25,3.823
+I095,data_scientist,5,C012,Model Evaluation & Tuning,ML/AI,Advanced,15,3.712
+I096,data_engineer,1,C015,Business & Communication,Soft Skills,Beginner,6,3.464
+I096,data_engineer,2,C005,SQL for Data Science,Database,Beginner,8,3.322
+I096,data_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,3.294
+I096,data_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.275
+I096,data_engineer,5,C004,Deep Learning with PyTorch,ML/AI,Advanced,30,3.149
+I097,generalist,1,C006,Data Visualization,Data Science,Intermediate,10,4.401
+I097,generalist,2,C014,Data Engineering Basics,Engineering,Intermediate,12,4.237
+I097,generalist,3,C003,Machine Learning Basics,ML/AI,Intermediate,20,4.142
+I097,generalist,4,C002,Data Analysis with Pandas,Data Science,Intermediate,12,4.102
+I097,generalist,5,C008,NLP Fundamentals,ML/AI,Advanced,25,4.058
+I098,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,4.779
+I098,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,4.764
+I098,ml_engineer,3,C014,Data Engineering Basics,Engineering,Intermediate,12,4.509
+I098,ml_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,4.462
+I098,ml_engineer,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,4.332
+I099,ml_engineer,1,C006,Data Visualization,Data Science,Intermediate,10,3.746
+I099,ml_engineer,2,C015,Business & Communication,Soft Skills,Beginner,6,3.644
+I099,ml_engineer,3,C005,SQL for Data Science,Database,Beginner,8,3.485
+I099,ml_engineer,4,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.299
+I099,ml_engineer,5,C014,Data Engineering Basics,Engineering,Intermediate,12,3.29
+I100,data_scientist,1,C015,Business & Communication,Soft Skills,Beginner,6,4.015
+I100,data_scientist,2,C003,Machine Learning Basics,ML/AI,Intermediate,20,3.854
+I100,data_scientist,3,C010,Git & Version Control,Engineering,Beginner,5,3.774
+I100,data_scientist,4,C001,Python Fundamentals,Programming,Beginner,10,3.774
+I100,data_scientist,5,C002,Data Analysis with Pandas,Data Science,Intermediate,12,3.773
